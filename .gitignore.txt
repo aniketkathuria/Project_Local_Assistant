@@ -1,0 +1,4 @@
+ai_projects/
+__pycache__/
+*.xlsx
+*.log
