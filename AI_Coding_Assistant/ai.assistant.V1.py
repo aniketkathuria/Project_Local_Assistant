@@ -6,7 +6,7 @@ client = OpenAI(api_key=os.getenv("OPENAI_API_KEY"))
 messages = [
     {"role": "system", "content": "You are a helpful engineering assistant."}
 ]
-
+# in branch 2
 while True:
     question = input("\nYou: ")
 
