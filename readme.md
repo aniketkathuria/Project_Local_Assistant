@@ -14,3 +14,4 @@ A CLI-based AI Coding Assistant that can:
 - .gitignore controlled structure
 
 Built as part of learning AI system architecture.
+Adding this line in GITHUB
