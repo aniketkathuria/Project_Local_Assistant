@@ -15,3 +15,4 @@ A CLI-based AI Coding Assistant that can:
 
 Built as part of learning AI system architecture.
 Line added locally
+Adding this line in GITHUB
